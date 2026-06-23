@@ -1,0 +1,76 @@
+{
+  "version": "0.1.0",
+  "note": "Seed equivalence set. Each group lists interchangeable tools with a confidence in [0,1] for substituting one for another. Curate/expand from O*NET 'Tools & Technology' and ESCO taxonomies. Lower confidence = more caveated interchange.",
+  "groups": [
+    {
+      "category": "CAD",
+      "confidence": 0.85,
+      "tools": ["SolidWorks", "Autodesk Inventor", "PTC Creo", "Siemens NX", "CATIA"]
+    },
+    {
+      "category": "CAD-2D",
+      "confidence": 0.8,
+      "tools": ["AutoCAD", "DraftSight", "Microstation"]
+    },
+    {
+      "category": "cloud",
+      "confidence": 0.7,
+      "tools": ["AWS", "Microsoft Azure", "Google Cloud Platform"]
+    },
+    {
+      "category": "container-orchestration",
+      "confidence": 0.8,
+      "tools": ["Kubernetes", "Amazon ECS", "Docker Swarm", "Nomad"]
+    },
+    {
+      "category": "ci-cd",
+      "confidence": 0.8,
+      "tools": ["Jenkins", "GitLab CI", "GitHub Actions", "CircleCI", "Travis CI", "Azure Pipelines"]
+    },
+    {
+      "category": "rdbms",
+      "confidence": 0.8,
+      "tools": ["PostgreSQL", "MySQL", "Microsoft SQL Server", "Oracle Database", "MariaDB"]
+    },
+    {
+      "category": "nosql-document",
+      "confidence": 0.75,
+      "tools": ["MongoDB", "Amazon DynamoDB", "Couchbase", "CosmosDB"]
+    },
+    {
+      "category": "frontend-framework",
+      "confidence": 0.7,
+      "tools": ["React", "Angular", "Vue.js", "Svelte"]
+    },
+    {
+      "category": "python-web",
+      "confidence": 0.7,
+      "tools": ["Django", "Flask", "FastAPI"]
+    },
+    {
+      "category": "bi-viz",
+      "confidence": 0.75,
+      "tools": ["Tableau", "Power BI", "Looker", "Qlik"]
+    },
+    {
+      "category": "iac",
+      "confidence": 0.75,
+      "tools": ["Terraform", "AWS CloudFormation", "Pulumi", "Ansible"]
+    }
+  ],
+  "aliases": {
+    "react.js": "React",
+    "reactjs": "React",
+    "vue": "Vue.js",
+    "vuejs": "Vue.js",
+    "postgres": "PostgreSQL",
+    "k8s": "Kubernetes",
+    "gcp": "Google Cloud Platform",
+    "azure": "Microsoft Azure",
+    "amazon web services": "AWS",
+    "ms sql": "Microsoft SQL Server",
+    "sql server": "Microsoft SQL Server",
+    "inventor": "Autodesk Inventor",
+    "creo": "PTC Creo"
+  }
+}
